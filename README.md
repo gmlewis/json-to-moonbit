@@ -1,4 +1,6 @@
-# gmlewis/json-to-moonbit
+# gmlewis/json-to-moonbit - ARCHIVED
+
+This program is no longer maintained and has been ARCHIVED.
 
 Translates JSON into MoonBit code. [Check it out!](http://gmlewis.github.io/json-to-moonbit)
 
@@ -38,9 +40,10 @@ The code has been updated to support compiler:
 
 ```bash
 $ moon version --all
-moon 0.1.20240920 (13f54ef 2024-09-20) ~/.moon/bin/moon
-moonc v0.1.20240920+a1bf2bf0d ~/.moon/bin/moonc
-moonrun 0.1.20240920 (13f54ef 2024-09-20) ~/.moon/bin/moonrun
+moon 0.1.20261218 (6ec65ea 2026-12-18) ~/.moon/bin/moon
+moonc v1.0.0-rc3+59b6157b9 (2026-12-22) ~/.moon/bin/moonc
+moonrun 0.1.20261218 (6ec65ea 2026-12-18) ~/.moon/bin/moonrun
+
 ```
 
 
